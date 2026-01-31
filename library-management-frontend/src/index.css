@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Agar v4 use kar rahe hain toh sirf upar wali line kaafi hai, 
+otherwise v3 ke liye neeche wali 3 lines use karein: */
+/* @tailwind base;
+@tailwind components;
+@tailwind utilities; 
+*/
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background-color: #f8fafc;
+}
